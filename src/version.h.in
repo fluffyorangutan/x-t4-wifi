@@ -1,0 +1,2 @@
+// made by cmake from the VERSION file at the repo root. do not edit the copy in build/.
+#define X_T4_WIFI_VERSION "@X_T4_WIFI_VERSION@"
